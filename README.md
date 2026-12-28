@@ -9,7 +9,7 @@ Pune, India
 
 ## About
 
-Engineering leader with **17 years of experience** building and scaling enterprise software, SaaS, data platforms, cloud and AI solutions. I lead multidisciplinary engineering organizations through senior leaders and architects across India, the United States, Europe and Canada, shaping technology strategy, architecture, engineering excellence and predictable delivery.
+Engineering leader with **17 years of experience** building and scaling enterprise software, SaaS & Data Platforms, Cloud and AI Solutions. I lead multidisciplinary engineering organizations through senior leaders and architects across India, United States, Europe and Canada, shaping technology strategy, architecture, engineering excellence and predictable delivery.
 
 I champion **AI-first engineering**, applying GenAI, AI-assisted development, Spec-Driven Development (SDD) and AI-DLC with responsible-use guardrails. I partner with C-suite leaders and customers on strategic technical engagements, solution shaping, RFPs and pre-sales.
 
