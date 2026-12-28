@@ -4,7 +4,7 @@
 
 Pune, India  
 
-[LinkedIn](https://linkedin.com/in/sarangparsodkar) · [Email](mailto:sarang.parsodkar@gmail.com) .[X](https://x.com/sarangparsodkar)
+[LinkedIn](https://linkedin.com/in/sarangparsodkar) · [Email](mailto:sarang.parsodkar@gmail.com) · [X](https://x.com/sarangparsodkar)
 ---
 
 ## About
