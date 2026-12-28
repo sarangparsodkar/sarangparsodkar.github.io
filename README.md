@@ -1,10 +1,10 @@
 # Sarang S. Parsodkar
 
-**Engineering Leader | AI-First Engineering | Enterprise SaaS, Data Platforms & Cloud**
+# Engineering Leader | AI-First Engineering | Enterprise SaaS, Data Platforms & Cloud #
 
 Pune, India  
-[LinkedIn](https://linkedin.com/in/sarangparsodkar) · [Email](mailto:sarang.parsodkar@gmail.com)
 
+[LinkedIn](https://linkedin.com/in/sarangparsodkar) · [Email](mailto:sarang.parsodkar@gmail.com) .[X](https://x.com/sarangparsodkar)
 ---
 
 ## About
